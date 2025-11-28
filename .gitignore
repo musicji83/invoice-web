@@ -41,3 +41,9 @@ yarn-error.log*
 next-env.d.ts
 .env*.local
 .specstory/history/*-root-test-txt.md
+
+# MCP (Model Context Protocol) - contains local paths
+.mcp.json
+
+# Shrimp Task Manager local data
+shrimp_data/
